@@ -50,38 +50,22 @@ Eight MIT-licensed tools, each with a one-command offline demo.
 ### PowerShell
 
 - [**endpoint-quorum**](https://github.com/Abbasi26/endpoint-quorum) — Finds the devices Intune, Entra ID and Defender disagree about.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/endpoint-quorum)](https://github.com/Abbasi26/endpoint-quorum/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/endpoint-quorum?label=release)](https://github.com/Abbasi26/endpoint-quorum/releases/latest)
 
 - [**grundschutz-check**](https://github.com/Abbasi26/grundschutz-check) — Windows 11 hardening evidence mapped to BSI Grundschutz requirements.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/grundschutz-check)](https://github.com/Abbasi26/grundschutz-check/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/grundschutz-check?label=release)](https://github.com/Abbasi26/grundschutz-check/releases/latest)
 
 - [**secure-app-factory**](https://github.com/Abbasi26/secure-app-factory) — Packages Windows apps only when the installer matches its pinned hash.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/secure-app-factory)](https://github.com/Abbasi26/secure-app-factory/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/secure-app-factory?label=release)](https://github.com/Abbasi26/secure-app-factory/releases/latest)
 
 ### Python
 
 - [**certclock**](https://github.com/Abbasi26/certclock) — Catches certificates that expire with their CA, not just on their own.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/certclock)](https://github.com/Abbasi26/certclock/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/certclock?label=release)](https://github.com/Abbasi26/certclock/releases/latest)
 
 - [**logsieve**](https://github.com/Abbasi26/logsieve) — One timeline from scattered Windows logs, with identifiers redacted.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/logsieve)](https://github.com/Abbasi26/logsieve/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/logsieve?label=release)](https://github.com/Abbasi26/logsieve/releases/latest)
 
 - [**patchorder**](https://github.com/Abbasi26/patchorder) — Turns a short YAML inventory into a ranked CVE patch briefing.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/patchorder)](https://github.com/Abbasi26/patchorder/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/patchorder?label=release)](https://github.com/Abbasi26/patchorder/releases/latest)
 
 - [**runbook-rehearsal**](https://github.com/Abbasi26/runbook-rehearsal) — Catches dead links, missing files and broken scripts in runbooks.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/runbook-rehearsal)](https://github.com/Abbasi26/runbook-rehearsal/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/runbook-rehearsal?label=release)](https://github.com/Abbasi26/runbook-rehearsal/releases/latest)
 
 - [**specfreeze**](https://github.com/Abbasi26/specfreeze) — Freezes design decisions as a contract and rejects code that drifts.
-  [![stars](https://img.shields.io/github/stars/Abbasi26/specfreeze)](https://github.com/Abbasi26/specfreeze/stargazers)
-  [![release](https://img.shields.io/github/v/release/Abbasi26/specfreeze?label=release)](https://github.com/Abbasi26/specfreeze/releases/latest)
 
 ## Writing
 
