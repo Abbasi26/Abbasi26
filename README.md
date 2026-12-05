@@ -8,6 +8,17 @@ Senior System Engineer focused on endpoint management (Intune/Entra), PKI, patch
 
 [**Website**](https://abbasi26.github.io/) · [**Writing**](https://abbasi26.github.io/posts/) · [**RSS**](https://abbasi26.github.io/index.xml)
 
+## Start with a task
+
+- [Compare device records in Intune, Entra ID and Defender](https://abbasi26.github.io/projects/endpoint-quorum/)
+- [Build a repeatable, hash-pinned Win32 package](https://abbasi26.github.io/projects/secure-app-factory/)
+- [Reconstruct a Windows incident from multiple logs](https://abbasi26.github.io/projects/logsieve/)
+- [Collect Windows hardening evidence](https://abbasi26.github.io/projects/grundschutz-check/)
+- [Catch certificate and CA expiry](https://abbasi26.github.io/projects/certclock/)
+- [Prioritize patches for deployed versions](https://abbasi26.github.io/projects/patchorder/)
+- [Check a runbook before relying on it](https://abbasi26.github.io/projects/runbook-rehearsal/)
+- [Keep code aligned with a written interface contract](https://abbasi26.github.io/projects/specfreeze/)
+
 ## Open-source tools
 
 <table>
