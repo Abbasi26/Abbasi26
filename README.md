@@ -8,6 +8,20 @@ Senior System Engineer focused on endpoint management (Intune/Entra), PKI, patch
 
 [**Website**](https://abbasi26.github.io/) · [**Writing**](https://abbasi26.github.io/posts/) · [**RSS**](https://abbasi26.github.io/index.xml)
 
+## Evaluate a tool offline
+
+Pick a question below and start with the fictional demo in the linked project.
+Before a pilot, record the input, the expected finding and who can act on it.
+Check one known exception and one missing data source. If the report cannot
+explain the difference, keep it out of an automated decision.
+
+| Question | Pilot evidence |
+| --- | --- |
+| Can we reconcile a device? | A match across the consoles and one ambiguous case for manual review |
+| Can we repeat an application build? | The installer hash and package provenance from two isolated runs |
+| Can we renew a certificate in time? | The expiry date, the responsible team and any gaps in collection |
+| Can another engineer use the runbook? | A rehearsal report and the steps that still need a live exercise |
+
 ## Start with a task
 
 - [Compare device records in Intune, Entra ID and Defender](https://abbasi26.github.io/projects/endpoint-quorum/)
