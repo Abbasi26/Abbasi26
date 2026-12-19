@@ -19,8 +19,12 @@ explain the difference, keep it out of an automated decision.
 | --- | --- |
 | Can we reconcile a device? | A match across the consoles and one ambiguous case for manual review |
 | Can we repeat an application build? | The installer hash and package provenance from two isolated runs |
+| Can we reconstruct an incident across logs? | A merged timeline with identifiers redacted and one missing log source flagged |
+| Can we document Windows 11 hardening evidence? | A cited report distinguishing a verified control from an unverified mapping |
 | Can we renew a certificate in time? | The expiry date, the responsible team and any gaps in collection |
+| Can we justify patch priority from an inventory? | A ranked briefing showing KEV, EPSS and a version that still needs review |
 | Can another engineer use the runbook? | A rehearsal report and the steps that still need a live exercise |
+| Can we catch code drift against a contract? | A frozen interface contract and a rejected change that violates it |
 
 ## Start with a task
 
@@ -91,6 +95,10 @@ Eight MIT-licensed tools, each with a one-command offline demo.
 - [**runbook-rehearsal**](https://github.com/Abbasi26/runbook-rehearsal) — Catches dead links, missing files and broken scripts in runbooks.
 
 - [**specfreeze**](https://github.com/Abbasi26/specfreeze) — Freezes design decisions as a contract and rejects code that drifts.
+
+## Local LLM inference (C17)
+
+- [**Kern8**](https://github.com/Abbasi26/Kern8) — A local inference prototype with an optional loopback service and stdio MCP adapter.
 
 ## Writing
 
